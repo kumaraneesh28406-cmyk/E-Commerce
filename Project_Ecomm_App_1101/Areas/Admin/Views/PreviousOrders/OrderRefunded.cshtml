@@ -1,0 +1,20 @@
+﻿@model int
+<div class="container row">
+    <div>
+        <a class="btn btn-success" asp-action="Index" asp-controller="Home" asp-area="Customer">
+            <i class="bi bi-arrow-left-square">Back To Home</i>
+        </a>
+    </div>
+    <div class="col-12 text-center">
+        <h1 class="text-primary text-center">Order Refunded Successfully</h1><br />
+        <img src="" style="width:50%" />
+    </div>
+    <div class="col-12 text-center" style="color:green">
+        <br />
+        Hey There! <br />
+        We have refunded your order and  will send a follow up email shortly!
+        <br />
+        Your Order Number is :@Model
+    </div>
+
+</div>

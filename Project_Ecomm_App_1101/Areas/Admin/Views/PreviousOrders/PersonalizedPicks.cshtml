@@ -1,0 +1,53 @@
+﻿@using Project_Ecomm_App_1101.Model;
+@model Project_Ecomm_App_1101.Model.ViewModels.OrdersVM
+<h2 class="text-primary text-center">Products you previously picked</h2>
+<div class="row border-2 ">
+    <table id="productTable" class="table  table-bordered table-striped">
+        <thead>
+           
+            <tr>
+                <th>OrderID</th>
+                <th>Product Name</th>
+                <th>Quantity</th>
+                <th>Image</th>
+            </tr>
+        </thead>
+      
+        @foreach (var item in Model.OrderDetailsList)
+        {
+            <tbody>
+
+                <tr>
+                    <td>@item.OrderHeaderId</td>
+                    <td>@item.Product.Title</td>
+                    <td>@item.Count</td>
+                    <td>
+                        <img src="@item.Product.ImageUrl" class="card-img-top rounded" width="250" height="95" />
+                    </td>
+                </tr>
+            </tbody>
+            
+        }
+
+          
+            
+    </table>
+</div>
+
+@* 
+@section scripts
+{
+    <script>
+        var dataTable;
+
+        $(document).ready(function () {
+            loadDataTable();
+        })
+
+        function loadDataTable() {
+            dataTable = $('#productTable').DataTable({
+
+            });
+        }
+                </script>
+} *@

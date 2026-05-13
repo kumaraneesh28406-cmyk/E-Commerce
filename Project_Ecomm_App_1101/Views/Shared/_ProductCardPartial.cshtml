@@ -1,0 +1,36 @@
+﻿@model IEnumerable<Project_Ecomm_App_1101.Model.Product>
+
+@if (!Model.Any())
+{
+    <div class="col-12">
+        <div class="alert alert-info">No products match your search.</div>
+    </div>
+}
+else
+{
+    @foreach (var prod in Model)
+    {
+        <div class="col-lg-3 col-md-6">
+            <div class="row p-2">
+                <div class="col-12 p-1" style="border:1px solid #008cba; border-radius: 5px;">
+                    <div class="card" style="border:3px;">
+                        <img src="@prod.ImageUrl" class="card-img-top rounded" width="250" height="250" />
+                        <div class="pl-1">
+                            <p class="card-title h5"><b style="color:#2c3e50">@prod.Title</b></p>
+                            <p class="card-title text-primary">by <b>@prod.Author</b></p>
+                        </div>
+                        <div style="padding-left:5px;">
+                            <p>List Price: <strike><b>₹@prod.ListPrice.ToString("0.00")</b></strike></p>
+                        </div>
+                        <div style="padding-left:5px;">
+                            <p style="color:maroon">As low as: <b>₹@prod.Price100.ToString("0.00")</b></p>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a asp-action="Details" class="btn btn-primary form-control" asp-route-id="@prod.Id">Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+}

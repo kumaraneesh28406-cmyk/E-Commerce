@@ -1,0 +1,48 @@
+D:\Asp.NET Core\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\bin\Debug\net6.0\Project_Ecomm_App_1101.Utility.deps.json
+D:\Asp.NET Core\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\bin\Debug\net6.0\Project_Ecomm_App_1101.Utility.dll
+D:\Asp.NET Core\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\bin\Debug\net6.0\Project_Ecomm_App_1101.Utility.pdb
+D:\Asp.NET Core\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.csproj.AssemblyReference.cache
+D:\Asp.NET Core\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.GeneratedMSBuildEditorConfig.editorconfig
+D:\Asp.NET Core\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.AssemblyInfoInputs.cache
+D:\Asp.NET Core\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.AssemblyInfo.cs
+D:\Asp.NET Core\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.csproj.CoreCompileInputs.cache
+D:\Asp.NET Core\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.dll
+D:\Asp.NET Core\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\refint\Project_Ecomm_App_1101.Utility.dll
+D:\Asp.NET Core\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.pdb
+D:\Asp.NET Core\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\ref\Project_Ecomm_App_1101.Utility.dll
+D:\Asp.NET Core projects\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\bin\Debug\net6.0\Project_Ecomm_App_1101.Utility.deps.json
+D:\Asp.NET Core projects\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\bin\Debug\net6.0\Project_Ecomm_App_1101.Utility.dll
+D:\Asp.NET Core projects\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\bin\Debug\net6.0\Project_Ecomm_App_1101.Utility.pdb
+D:\Asp.NET Core projects\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.csproj.AssemblyReference.cache
+D:\Asp.NET Core projects\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.GeneratedMSBuildEditorConfig.editorconfig
+D:\Asp.NET Core projects\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.AssemblyInfoInputs.cache
+D:\Asp.NET Core projects\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.AssemblyInfo.cs
+D:\Asp.NET Core projects\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.csproj.CoreCompileInputs.cache
+D:\Asp.NET Core projects\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.dll
+D:\Asp.NET Core projects\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\refint\Project_Ecomm_App_1101.Utility.dll
+D:\Asp.NET Core projects\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.pdb
+D:\Asp.NET Core projects\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\ref\Project_Ecomm_App_1101.Utility.dll
+D:\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\bin\Debug\net6.0\Project_Ecomm_App_1101.Utility.deps.json
+D:\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\bin\Debug\net6.0\Project_Ecomm_App_1101.Utility.dll
+D:\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\bin\Debug\net6.0\Project_Ecomm_App_1101.Utility.pdb
+D:\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.csproj.AssemblyReference.cache
+D:\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.AssemblyInfoInputs.cache
+D:\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.AssemblyInfo.cs
+D:\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.csproj.CoreCompileInputs.cache
+D:\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.dll
+D:\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\refint\Project_Ecomm_App_1101.Utility.dll
+D:\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.pdb
+D:\Project_Ecomm_1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\ref\Project_Ecomm_App_1101.Utility.dll
+F:\Book_Shopping1101\Project_Ecomm_App_1101.Utility\bin\Debug\net6.0\Project_Ecomm_App_1101.Utility.deps.json
+F:\Book_Shopping1101\Project_Ecomm_App_1101.Utility\bin\Debug\net6.0\Project_Ecomm_App_1101.Utility.dll
+F:\Book_Shopping1101\Project_Ecomm_App_1101.Utility\bin\Debug\net6.0\Project_Ecomm_App_1101.Utility.pdb
+F:\Book_Shopping1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.csproj.AssemblyReference.cache
+F:\Book_Shopping1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.GeneratedMSBuildEditorConfig.editorconfig
+F:\Book_Shopping1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.AssemblyInfoInputs.cache
+F:\Book_Shopping1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.AssemblyInfo.cs
+F:\Book_Shopping1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.csproj.CoreCompileInputs.cache
+F:\Book_Shopping1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.dll
+F:\Book_Shopping1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\refint\Project_Ecomm_App_1101.Utility.dll
+F:\Book_Shopping1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\Project_Ecomm_App_1101.Utility.pdb
+F:\Book_Shopping1101\Project_Ecomm_App_1101.Utility\obj\Debug\net6.0\ref\Project_Ecomm_App_1101.Utility.dll

@@ -1,0 +1,51 @@
+﻿@model IEnumerable<Project_Ecomm_App_1101.Model.OrderHeader>
+
+<div class="col-9 text-right border-bottom">
+    <h2 class="text-primary text-center">AllOrders</h2>
+
+</div>
+<div class="col-12">
+    <table id="AllOrders" class="table table-active table-bordered table-striped table-hover">
+        <thead>
+            <tr>
+                <th>OrderNo</th>
+                <th>Date</th>
+                <th>Name</th>
+                <th>OrderStatus</th>
+                <th>TotalAmount</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        @foreach (var order in Model)
+            {
+        <tbody>
+                <tr>
+                    <td>@order.Id</td>
+                    <td>@order.OrderDate</td>
+                    <td>@order.Name</td>
+                    <td>@order.OrderStatus</td>
+                    <td>@order.OrderTotal</td>
+
+                    <td>
+                        @Html.ActionLink("AllOrders", "OrderDetails", new { id = order.Id }, new { @class = "btn btn-info" })
+                    </td>
+                   @*  <td>
+                        <button type="submit">Duplicate Orders</button>
+
+                    </td> *@
+                </tr>
+            </tbody>
+            }
+    </table>
+</div>
+@section scripts
+    {
+    <script>
+        $(document).ready(function () {
+            $('#AllOrders').DataTable();
+        });
+    </script>
+}
+
+
+

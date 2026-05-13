@@ -1,0 +1,67 @@
+﻿@using Project_Ecomm_App_1101.Model;
+@model IEnumerable<Project_Ecomm_App_1101.Model.OrderDetail>
+<div class="row">
+    <div class="col-4">
+        <table id="tblData" class="table d-xxl-table-row table-bordered table-striped">
+            <thead>
+                <tr>
+                    <th colspan="4" class="text-center">Product Details</th>
+                </tr>
+                <tr>
+                    <th>OrderID</th>
+                    <th>Name</th>
+                    <th>Count</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.OrderHeaderId</td>
+                        <td>@item.Product.Title</td>
+                        <td>@item.Count</td>
+                        <td>@item.Product.Price</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+    <div class="col-8">
+        <table id="tblData" class="table d-xxl-table-row table-bordered table-striped">
+            <thead>
+                <tr>
+                    <th colspan="8" class="text-center">Order User Details</th>
+                </tr>
+                <tr>
+                    <th>ApplicationUser</th>
+                    <th>OrderDate</th>
+                    <th>OrderTotal</th>
+                    <th>OrderStatus</th>
+                    <th>PaymentStatus</th>
+                    <th>PaymentDueDate</th>
+                    <th>TransactionId</th>
+                    <th>ShippingDate</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var user in Model)
+                {
+                    <tr>
+                        <td>@user.OrderHeader.Name</td>
+                        <td>@user.OrderHeader.OrderDate</td>
+                        <td>@user.OrderHeader.OrderTotal</td>
+                        <td>@user.OrderHeader.OrderStatus</td>
+                        <td>@user.OrderHeader.PaymentStatus</td>
+                        <td>@user.OrderHeader.PaymentDueDate</td>
+                        <td>@user.OrderHeader.TransactionId</td>
+                        <td>@user.OrderHeader.ShippingDate</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+
+

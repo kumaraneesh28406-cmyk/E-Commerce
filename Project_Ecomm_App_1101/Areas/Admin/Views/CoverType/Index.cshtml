@@ -1,0 +1,26 @@
+﻿<div class="row">
+    <div class="col-9">
+        <h2 class="text-primary">Cover Type List</h2>
+    </div>
+    <div class="col-3">
+        <a asp-action="Upsert" class="btn btn-success form-control">
+            <i class="fas fa-plus"></i>&nbsp; Add New CoverType
+        </a>
+    </div>
+</div>
+<div class="container rounded border p-2 m-2">
+    <table id="tblData" class="table table-bordered table-striped table-active text-center">
+        <thead>
+            <tr>
+                <th>Actions</th>
+                <th>Name</th>
+                <th>Action</th>
+
+            </tr>
+        </thead>
+    </table>
+</div>
+@section Scripts
+    {
+    <script src="~/js/covertype.js"></script>
+}

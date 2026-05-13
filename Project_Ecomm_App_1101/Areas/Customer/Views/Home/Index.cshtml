@@ -1,0 +1,168 @@
+﻿
+
+
+
+
+
+@model IEnumerable<Project_Ecomm_App_1101.Model.Product>
+@using Microsoft.AspNetCore.Mvc.Rendering
+
+@{
+    ViewData["Title"] = "Home Page";
+    var categoryList = (IEnumerable<SelectListItem>)ViewBag.CategoryList;
+    var selectedCategoryId = ViewBag.SelectedCategoryId as int?;
+}
+
+<!-- 🔄 Background Carousel (now with lower z-index) -->
+<div id="homeBackgroundCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <div class="carousel-background" style="background-image: url('@Url.Content("~/images/img1.jpg")');"></div>
+        </div>
+        <div class="carousel-item">
+            <div class="carousel-background" style="background-image: url('@Url.Content("~/images/img2.jpg")');"></div>
+        </div>
+        <div class="carousel-item">
+            <div class="carousel-background" style="background-image: url('@Url.Content("~/images/img3.jpg")');"></div>
+        </div>
+    </div>
+</div>
+
+<!-- Main Content Area -->
+<div class="content-wrapper">
+    <!-- 🔍 Search + Product Section -->
+    <div class="container mt-4">
+        <form id="searchForm" class="mb-4">
+            <div class="row">
+                <div class="col-md-4">
+                    <select class="form-control" name="categoryId" id="categoryDropdown">
+                        <option value="">-- All Categories --</option>
+                        @foreach (var category in categoryList)
+                        {
+                            var isSelected = selectedCategoryId.HasValue && selectedCategoryId.Value.ToString() == category.Value;
+                            <option value="@category.Value" selected="@(isSelected ? "selected" : null)">
+                                @category.Text
+                            </option>
+                        }
+                    </select>
+                </div>
+
+                <div class="col-md-4">
+                    <input type="text" id="searchBox" class="form-control" placeholder="Search by Title or Author" />
+                </div>
+            </div>
+        </form>
+
+        <div id="productList" class="row">
+            @await Html.PartialAsync("_ProductCardPartial", Model)
+        </div>
+    </div>
+</div>
+
+@section Styles {
+    <style>
+        /* Fixed background carousel */
+        #homeBackgroundCarousel {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            z-index: -1; /* Behind everything */
+            overflow: hidden;
+        }
+
+        .carousel-background {
+            height: 100vh;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .carousel-item {
+            height: 100vh;
+        }
+
+        .carousel-background::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.3); /* Dark overlay for better text visibility */
+        }
+
+        /* Make content transparent */
+        .content-wrapper {
+            position: relative;
+            z-index: 1;
+            background-color: transparent; /* Changed from default */
+        }
+
+        /* Product card styling */
+        .card {
+            background-color: rgba(255, 255, 255, 0.7); /* Semi-transparent white */
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            border: none;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+            .card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+                background-color: rgba(255, 255, 255, 0.9); /* Slightly more opaque on hover */
+            }
+
+        /* Remove container background */
+        .container {
+            background-color: transparent; /* Changed from white */
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        /* Navbar fixes */
+        .navbar {
+            position: relative;
+            z-index: 1030;
+        }
+
+        .dropdown-menu {
+            z-index: 1031;
+        }
+    </style>
+}
+
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            function fetchFilteredProducts() {
+                const searchQuery = $("#searchBox").val();
+                const selectedCategory = $("#categoryDropdown").val();
+
+                $.ajax({
+                    url: '@Url.Action("Search", "Home", new { area = "Customer" })',
+                    type: 'GET',
+                    data: {
+                        query: searchQuery,
+                        categoryId: selectedCategory
+                    },
+                    success: function (data) {
+                        $("#productList").html(data);
+                    },
+                    error: function () {
+                        alert("Something went wrong while fetching products.");
+                    }
+                });
+            }
+
+            $("#searchBox").on("input", function () {
+                fetchFilteredProducts();
+            });
+
+            $("#categoryDropdown").on("change", function () {
+                fetchFilteredProducts();
+            });
+        });
+    </script>
+}

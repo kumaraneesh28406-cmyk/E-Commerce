@@ -1,0 +1,48 @@
+﻿@using Project_Ecomm_App_1101.Model;
+@model IEnumerable<Project_Ecomm_App_1101.Model.OrderHeader>
+<h2 class="text-primary text-center">Orders To Cancel</h2>
+
+<div class="row">  
+    <div class="col-12">
+        <table id="AllOrders" class="table d-xxl-table-row table-bordered table-striped">
+            <thead>
+                <tr>
+                    <th colspan="8" class="text-center">Order User Details</th>
+                </tr>
+                <tr>
+                    <th>Order ID</th>
+                    <th>OrderDate</th>
+                    <th>ApplicationUser</th>
+                    <th>OrderTotal</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var user in Model)
+                {
+                    <tr>
+                        <td>@user.Id</td>
+                        <td>@user.OrderDate</td>
+                        <td>@user.Name</td>
+                        <td>@user.OrderTotal</td>
+                        <td>
+                        <a asp-area="Admin" asp-controller="PreviousOrders" asp-action="CancelOrder" class="btn btn-danger">Cancel Selected Orders</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+@* @section scripts
+{
+    <script>
+        $(document).ready(function () {
+            $('#AllOrders').DataTable();
+        });
+    </script>
+} *@
+
+
+
+

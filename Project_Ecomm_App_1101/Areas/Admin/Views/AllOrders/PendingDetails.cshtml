@@ -1,0 +1,51 @@
+﻿@model IEnumerable<Project_Ecomm_App_1101.Model.OrderDetail>
+<h2 class="text-primary">Pending Orders</h2>
+<div class="row">
+    <div class="border p-2 m-2">
+        <form method="post" asp-controller="AllOrders" asp-action="/AllOrders/PendingOrders">
+            <div class="border p-2 m-2">
+                <table id="tblData" class="table table-active table-bordered table-striped">
+                    <thead>
+                        <tr>
+                            <td>is checked</td>
+                            <td>Order Id</td>
+                            <td>Order Status</td>
+                            <td>Order Total</td>
+                            <td>Email</td>
+                            <td>Order Date</td>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td><input type="checkbox" name="selectedOrders" value="@item.OrderHeader.Id" /></td>
+                                <td>@Html.DisplayFor(model=>item.OrderHeader.Id)</td>
+                                <td>@Html.DisplayFor(model=>item.OrderHeader.OrderStatus)</td>
+                                <td>@Html.DisplayFor(model=>item.OrderHeader.OrderTotal)</td>
+                                <td>@Html.DisplayFor(model=>item.OrderHeader.ApplicationUser.Email)</td>
+                                <td>@Html.DisplayFor(model=>item.OrderHeader.OrderDate)</td>
+
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+                <button type="submit" asp-area="Admin" asp-controller="AllOrders" asp-action="ApprovedOrders" class="btn btn-primary">Approve Selected Orders</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section scripts
+    {
+    <script>
+        $(document).ready(function () {
+            $('#tblData').DataTable();
+        });
+    </script>
+}
+
+
+
+
+

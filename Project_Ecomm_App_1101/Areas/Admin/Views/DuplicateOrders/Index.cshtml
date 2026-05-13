@@ -1,0 +1,53 @@
+﻿@model IEnumerable<Project_Ecomm_App_1101.Model.OrderHeader>
+
+<div class="col-9 text-right border-bottom">
+    <h2 class="text-primary text-center">AllOrders</h2>
+
+</div>
+<div class="col-12">
+    <table id="AllOrder" class="table table-active table-bordered table-striped table-bordered">
+        <thead>
+            <tr>
+                <td>OrderNo</td>
+                <td>Date</td>
+                <td>Name</td>
+                <td>OrderStatus</td>
+                <td>TotalAmount</td>
+                <td>Actions</td>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var order in Model)
+            {
+                <tr>
+                    <td>@order.Id</td>
+                    <td>@order.OrderDate</td>
+                    <td>@order.Name</td>
+                    <td>@order.OrderStatus</td>
+                    <td>@order.OrderTotal</td>
+
+                    <td>
+                        <a type="submit" asp-area="Admin" asp-controller="AllOrders" asp-action="PreviousOrders" class="btn btn-success"></a>
+                    </td>
+                    @*  <td>
+                <button type="submit">Duplicate Orders</button>
+
+                </td> *@
+                </tr>
+
+            }
+        </tbody>
+    </table>
+</div>
+@* @section scripts
+    {
+    <script>
+        $(document).ready(function () {
+            $('#AllOrders').DataTable();
+        });
+    </script>
+}
+ *@
+
+
+
